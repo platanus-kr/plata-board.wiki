@@ -10,5 +10,4 @@
 |          | ~~Session clustering~~                                                         |            |          | JWT와 함께 세션방식을 운용 할 수 있는지 확인 요망    |
 |          | [비밀글 기능](https://github.com/platanus-kr/plata-board/issues/64)            |            |          | 비밀글을 작성하고 특정 사용자만 볼 수 있게 하는 기능 |
 |          | [조회수 개선](https://github.com/platanus-kr/plata-board/issues/59)            |            |          | 조회수를 중복으로 누산할 수 있는 기능 개선           |
-|          | [Spring Data JPA](https://github.com/platanus-kr/plata-board/issues/75)        |            |          | Spring Data JDBC에서 JPA로 마이그레이션              |
 |          | [JUnit Part 2](https://github.com/platanus-kr/plata-board/issues/85)           |            |          | 테스트 코드 재 개선                                  |
